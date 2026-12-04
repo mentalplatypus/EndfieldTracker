@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:28:06Z",
+  "updated": "2026-12-04T14:58:05Z",
   "versions": [
     {
       "name": "Launch",
@@ -1251,12 +1251,6 @@
       "time": "2026-12-04T03:00:00Z"
     },
     {
-      "id": "6176",
-      "title": "Apple Pay Maintenance Notice",
-      "tab": "notices",
-      "time": "2026-12-04T02:00:00Z"
-    },
-    {
       "id": "0740",
       "title": "[Meeting You in the World o'Shrooms] Version Update Notes",
       "tab": "notices",
@@ -1333,6 +1327,12 @@
       "title": "[The Hearth Fire Beckons the Starry Flow] Chartered Headhunting",
       "tab": "notices",
       "time": "2026-11-04T10:00:00Z"
+    },
+    {
+      "id": "6179",
+      "title": "[Ancestral Spring Flows Anew] RE-Factor Headhunting #1 and [Tender Sprig Issue] RE-Factor Issue #1 Available",
+      "tab": "notices",
+      "time": "2026-10-28T10:00:00Z"
     }
   ]
 }
