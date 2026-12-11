@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T14:58:05Z",
+  "updated": "2026-12-11T05:57:04Z",
   "versions": [
     {
       "name": "Launch",
@@ -1245,6 +1245,12 @@
   },
   "news": [
     {
+      "id": "5290",
+      "title": "A Heartfelt Thank You | A Gift of Appreciation for Endministrators",
+      "tab": "news",
+      "time": "2026-12-11T03:09:00Z"
+    },
+    {
       "id": "4485",
       "title": "Updates to Map Tools, Game Data, and More",
       "tab": "news",
@@ -1327,12 +1333,6 @@
       "title": "[The Hearth Fire Beckons the Starry Flow] Chartered Headhunting",
       "tab": "notices",
       "time": "2026-11-04T10:00:00Z"
-    },
-    {
-      "id": "6179",
-      "title": "[Ancestral Spring Flows Anew] RE-Factor Headhunting #1 and [Tender Sprig Issue] RE-Factor Issue #1 Available",
-      "tab": "notices",
-      "time": "2026-10-28T10:00:00Z"
     }
   ]
 }
