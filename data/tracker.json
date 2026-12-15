@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T05:57:04Z",
+  "updated": "2026-12-15T12:03:49Z",
   "versions": [
     {
       "name": "Launch",
@@ -1044,7 +1044,7 @@
       "start": "2026-12-16T12:00",
       "end": "next",
       "featured": "Rossi",
-      "art": "https://web-static.hg-cdn.com/upload/image/20260326/d13f0d8d040c82c36e756bb10c35bcbc.png"
+      "art": "https://web-static.hg-cdn.com/upload/image/20261214/83332a1b8f604febf830271a2a6f1069.png"
     },
     {
       "name": "Scarlet Claws Issue",
@@ -1245,6 +1245,12 @@
   },
   "news": [
     {
+      "id": "0733",
+      "title": "[Precious Scarlet] RE-Factor Headhunting #1 and [Scarlet Claws Issue] RE-Factor Issue #1 Available",
+      "tab": "notices",
+      "time": "2026-12-15T10:30:00Z"
+    },
+    {
       "id": "5290",
       "title": "A Heartfelt Thank You | A Gift of Appreciation for Endministrators",
       "tab": "news",
@@ -1327,12 +1333,6 @@
       "title": "[Moongleam Issue] LTO Details",
       "tab": "notices",
       "time": "2026-11-04T10:30:00Z"
-    },
-    {
-      "id": "7012",
-      "title": "[The Hearth Fire Beckons the Starry Flow] Chartered Headhunting",
-      "tab": "notices",
-      "time": "2026-11-04T10:00:00Z"
     }
   ]
 }
