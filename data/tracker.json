@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T12:03:49Z",
+  "updated": "2026-12-22T10:24:00Z",
   "versions": [
     {
       "name": "Launch",
@@ -1245,6 +1245,12 @@
   },
   "news": [
     {
+      "id": "1318",
+      "title": "[Endmin! Let's Sort the Prezzies!] Fun & Games Event Details",
+      "tab": "notices",
+      "time": "2026-12-22T04:00:00Z"
+    },
+    {
       "id": "0733",
       "title": "[Precious Scarlet] RE-Factor Headhunting #1 and [Scarlet Claws Issue] RE-Factor Issue #1 Available",
       "tab": "notices",
@@ -1327,12 +1333,6 @@
       "title": "Special Thanks | A Gift of Gratitude for Endministrator",
       "tab": "notices",
       "time": "2026-11-19T03:05:00Z"
-    },
-    {
-      "id": "6178",
-      "title": "[Moongleam Issue] LTO Details",
-      "tab": "notices",
-      "time": "2026-11-04T10:30:00Z"
     }
   ]
 }
