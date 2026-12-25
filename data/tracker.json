@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:34:27Z",
+  "updated": "2026-12-25T10:43:29Z",
   "versions": [
     {
       "name": "Launch",
@@ -1252,6 +1252,12 @@
   },
   "news": [
     {
+      "id": "4475",
+      "title": "Arknights: Endfield [Meeting You in the World o'Shrooms] Development Insights",
+      "tab": "notices",
+      "time": "2026-12-25T09:00:00Z"
+    },
+    {
       "id": "1318",
       "title": "[Endmin! Let's Sort the Prezzies!] Fun & Games Event Details",
       "tab": "notices",
@@ -1334,12 +1340,6 @@
       "title": "[11/19/2026] Account Suspension Notice",
       "tab": "notices",
       "time": "2026-11-19T13:15:00Z"
-    },
-    {
-      "id": "5205",
-      "title": "Special Thanks | A Gift of Gratitude for Endministrator",
-      "tab": "notices",
-      "time": "2026-11-19T03:05:00Z"
     }
   ]
 }
