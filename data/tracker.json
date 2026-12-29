@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T10:43:29Z",
+  "updated": "2026-12-29T17:21:21Z",
   "versions": [
     {
       "name": "Launch",
@@ -1248,9 +1248,16 @@
     "Homecoming": "2026-07-11T02:30:00Z",
     "Dreamscape of Wind and Snow": "2026-08-22T10:00:00Z",
     "Sanctuary of Ink": "2026-10-06T12:00:00Z",
-    "Meeting You in the World o'Shrooms": "2026-11-21T12:00:00Z"
+    "Meeting You in the World o'Shrooms": "2026-11-21T12:00:00Z",
+    "The Pallid's End": "2026-12-29T13:00:00Z"
   },
   "news": [
+    {
+      "id": "8984",
+      "title": "[The Pallid's End] New Version Guide Now Live | Pre-register and browse to get Oroberyl×2000!",
+      "tab": "news",
+      "time": "2026-12-29T13:00:00Z"
+    },
     {
       "id": "4475",
       "title": "Arknights: Endfield [Meeting You in the World o'Shrooms] Development Insights",
@@ -1334,12 +1341,6 @@
       "title": "[Meeting You in the World o'Shrooms] New Version Guide Page Release Details",
       "tab": "notices",
       "time": "2026-11-21T12:00:00Z"
-    },
-    {
-      "id": "9568",
-      "title": "[11/19/2026] Account Suspension Notice",
-      "tab": "notices",
-      "time": "2026-11-19T13:15:00Z"
     }
   ]
 }
