@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:21:21Z",
+  "updated": "2026-12-30T06:42:08Z",
   "versions": [
     {
       "name": "Launch",
@@ -1253,6 +1253,12 @@
   },
   "news": [
     {
+      "id": "3821",
+      "title": "[The Pallid's End] Version DEV Comm",
+      "tab": "news",
+      "time": "2026-12-30T02:30:00Z"
+    },
+    {
       "id": "8984",
       "title": "[The Pallid's End] New Version Guide Now Live | Pre-register and browse to get Oroberyl×2000!",
       "tab": "news",
@@ -1335,12 +1341,6 @@
       "title": "[Meeting You in the World o'Shrooms] Version DEV Comm",
       "tab": "news",
       "time": "2026-11-22T02:30:00Z"
-    },
-    {
-      "id": "9569",
-      "title": "[Meeting You in the World o'Shrooms] New Version Guide Page Release Details",
-      "tab": "notices",
-      "time": "2026-11-21T12:00:00Z"
     }
   ]
 }
